@@ -1,8 +1,8 @@
-body {background-color:black;  color:white; font-size:20px; font-weight: 100; font-family:'Courier New', Courier;}
-button, input{background-color:white; color:black; transition: 0.5s;font-size: 15px; font-weight: 50; font-family:'Times New Roman', Times, serif}
+body {background-color:black;  color:white; font-size:25px; font-weight: 100; font-family:'Courier New', Courier;}
+button, input{background-color:white; color:black; transition: 0.5s;font-size: 18px; font-weight: 50; font-family:'Times New Roman', Times, serif}
 button:hover{background-color:lime; box-shadow: 0 0 10px lime; cursor: pointer;}
 button:active{transform:scale(0.90);}
 input:focus{outline: 1px solid lime; box-shadow: 0 0 10px lime}
 h1{transition: 0.5s;}
-h1:hover{text-shadow: 0 0 20px lime}
+h1:hover{text-shadow: 0 0 15px lime}
 #start-game{font-size: 35px;}

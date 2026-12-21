@@ -20,6 +20,7 @@ const playAgain = document.getElementById("play-again")
 const mainMenu = document.getElementById("main-menu")
 const gameScreen = document.getElementById("game-screen")
 const startGame = document.getElementById("start-game")
+const winMusic = document.getElementById("win-music")
 let computerUnlocked = false;
 lookBtn.addEventListener("click", () => {description.textContent = "You look around the room and see a locked door in the corner. You see a mousehole in the wall, right next to the door. Finally, in the other corner of the room, you see a small table with a small note written on it."; roomChoices.hidden = false; lookBtn.hidden = true})
 mouseHole.addEventListener("click", () => {description.textContent = "Through the mousehole, you see no mice, thank god. What you do see instead was another note, within reach."; roomChoices.hidden = true; mouseholeChoices.hidden = false; goBack.hidden = false; takeMouseholeNote.hidden = false;})
@@ -31,6 +32,8 @@ guessKeypadCode.addEventListener("click", () => {if(keypadUnlocked === true) {de
 submitKeypad.addEventListener("click", () => {if(keypadInput.value.trim() === "1477") {description.textContent = "Click! The keypad shows green and unlocks."; keypadUnlocked = true; keypadChoices.hidden = true; checkEscape();} else{description.textContent = "Incorrect code. Try again."; keypadInput.value = ""}})
 guessComputerCode.addEventListener("click", () => {if(computerUnlocked === true) {description.textContent = "'The computer is already open.'"; roomChoices.hidden = true; goBack.hidden = false;} else{description.textContent = "'Enter computer password:'"; roomChoices.hidden = true; computerChoices.hidden = false; goBack.hidden = false;}})
 submitComputer.addEventListener("click", () => {if(computerInput.value.trim().toLowerCase() === "mousehole"){description.textContent = "The computer confirms with 'opened'."; computerUnlocked = true; computerChoices.hidden = true;checkEscape(); }else{description.textContent = "'Incorrect password...'"; computerInput.value = "";}})
-    function checkEscape() {if (keypadUnlocked === true && computerUnlocked === true) {description.textContent = "You wait for a couple of seconds, and then the door opens. You peek outside, see sunlight after what seems like a decade, and get out of the dark room. Congrats, you have escaped the room. Outside is fresh air, and it is still sunny, somewhere in the evening. You run home."; roomChoices.hidden = true; goBack.hidden = true; playAgain.hidden = false;}}
+    function checkEscape() {if (keypadUnlocked === true && computerUnlocked === true) {description.textContent = "You wait for a couple of seconds, and then the door opens. You peek outside, see sunlight after what seems like a decade, and get out of the dark room. Congrats, you have escaped the room. Outside is fresh air, and it is still sunny, somewhere in the evening. You run home."; roomChoices.hidden = true; goBack.hidden = true; playAgain.hidden = false; winMusic.play()}}
 playAgain.addEventListener("click", () => location.reload())
 startGame.addEventListener("click", () => {mainMenu.hidden = true; gameScreen.hidden = false;})
+keypadInput.addEventListener("keydown", (event) => {if(event.key === "Enter") submitKeypad.click();})
+computerInput.addEventListener("keydown", (event) => {if(event.key === "Enter") submitComputer.click();})
