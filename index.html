@@ -5,30 +5,36 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1> The Escape Room </h1>
-    <p id="room-description">You wake up in a dark room, feeling the cold environment around you. You can't see anything, but that's because your eyes are closed. That's strange, you were on a calm walk on a sunny day. The room is the complete opposite, dark and cold.</p>
+   <h1> The Escape Room </h1>
+    <div id="main-menu">
+   <button id="start-game">Play</button>
+</div>
+   <div id="game-screen" hidden>
+<p id="room-description">You wake up in a dark room, feeling the cold environment around you. You can't see anything, but that's because your eyes are closed. That's strange, you were on a calm walk on a sunny day. The room is the complete opposite, dark and cold.</p>
     <button id="look-around-the-room">Look around the room</button>
     <div id="room-choices" hidden>
-    <button id="look-through-the-mouse-hole">look through mousehole</button>
-    <button id="inspect-the-locked-door">inspect locked door</button>
-    <button id="read-the-note">read note</button>
-    <button id="guess-keypad-code">guess keypad code</button>
-    <button id="guess-computer-code">guess computer code</button>
+    <button id="look-through-the-mouse-hole">Look through mousehole</button>
+    <button id="inspect-the-locked-door">Inspect locked door</button>
+    <button id="read-the-note">Read table note</button>
+    <button id="guess-keypad-code">Guess keypad code</button>
+    <button id="guess-computer-code">Guess computer code</button>
     </div>
     <div id="mousehole-choices" hidden>
         <button id="take-note-and-read">Take note and read</button>
         </div>
     <div id="keypad-choices" hidden>
         <input type="text" id="keypad-input"placeholder="Enter code">   
-        <button id="submit-keypad">submit</button>
+        <button id="submit-keypad">Submit</button>
     </div>
     <div id="computer-choices" hidden>
         <input type="text" id="computer-input" placeholder="Enter code">
-        <button id="submit-computer">submit</button>
+        <button id="submit-computer">Submit</button>
     </div>
         <div id="go-back-choices">
         <button id="go-back" hidden>Go back</button>
     </div>
-    <script src="script.js"></script> 
+    <button id="play-again" hidden>Play Again?</button>
+    </div> 
+     <script src="script.js"></script> 
 </body>
 </html>
