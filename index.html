@@ -1,17 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <title>The Escape Room</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1> The Escape Room </h1>
-    <p id="room-description">You wake up in a dark room, feeling the cold environment around you. You can't see anything, but that's because your eyes are closed. That's strange, the last thing you remember was a calm walk on a sunny day. The room is the complete opposite, dark and cold.</p>
+    <p id="room-description">You wake up in a dark room, feeling the cold environment around you. You can't see anything, but that's because your eyes are closed. That's strange, you were on a calm walk on a sunny day. The room is the complete opposite, dark and cold.</p>
     <button id="look-around-the-room">Look around the room</button>
     <div id="room-choices" hidden>
-    <button id="Look-through-the-mouse-hole">the player looks through the mouse-hole</button>
-    <button id="inspect-the-locked-door">the player looks at the locked door</button>
-    <button id="read-the-notes">the player reads the note, since they don't know yet.</button>
+    <button id="look-through-the-mouse-hole">look through mousehole</button>
+    <button id="inspect-the-locked-door">inspect locked door</button>
+    <button id="read-the-note">read the note</button>
     </div>
+    <div id="mousehole-choices" hidden>
+        <button id="take-note-and-read">Take note and read</button>
+        <button id="go-back">Go back</button>
+        </div>
+    
     <script src="script.js"></script> 
 </body>
 </html>
