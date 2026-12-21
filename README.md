@@ -5,7 +5,7 @@ JavaScript was a tough one for me. So, I won't give myself full credit here. I u
 
 ## Instructions:
 To play this game, simply press Play. Once your out of the main menu, **PLEASE** read the story. It will help you out a lot. Click on the buttons, keep reading, and try 
-to find out what the Keypad and Computer codes are.
+to find out what the Keypad and Computer codes are. Oh, if you don't like clicking submit buttons, simply press Enter.
 
 
 
