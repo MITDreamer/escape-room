@@ -4,7 +4,7 @@ the 3 day escape room that will happen for Hack Club PHANTOM, I got the idea of 
 JavaScript was a tough one for me. So, I won't give myself full credit here. I used Gemini as a debugger for my code, but other than that I wrote everything myself. 
 
 ## Instructions:
-To play this game, simply press Play. Once your out of the main menu, **PLEASE** read the story. It will help you out a lot. Click on the buttons, keep reading, and try 
+To play this game, simply press Play. Once you're out of the main menu, **PLEASE** read the story. It will help you out a lot. Click on the buttons, keep reading, and try 
 to find out what the Keypad and Computer codes are. Oh, if you don't like clicking submit buttons, simply press Enter.
 
 
@@ -15,4 +15,4 @@ to find out what the Keypad and Computer codes are. Oh, if you don't like clicki
 
 
 
-If your still stuck for the Computer code, click on the "Look at locked door". It will help you out a lot :).
+If you're still stuck for the Computer code, click on the "Look at locked door". It will help you out a lot :).
